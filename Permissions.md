@@ -5,10 +5,10 @@ User -- LIT Project/Teach Leads
 Guest -- Anyone else interested in view options only
 
 **Item Level Permissions**
-* Card
-* Complexity
-* Impact
-* Cycle Review
-* LIT Priority
-* Assessment
-* Reports
+* Card (Add, Update, Delete)
+* Complexity (Import, Update)
+* Impact (Import, Update)
+* Cycle Review (New, Update)  
+* LIT Priority (Add, Update)
+* Assessment (Import, Update)
+* Reports (Export, View)
